@@ -1,7 +1,7 @@
 {
   "id": "AS45-EA8A2A29A012534AD32E",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Экономист по управленческому анализу",
   "agent": "avto-management-economist",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "d1614f84a91714644d375fcb3607581be45b6f3c24c59fb0e13438e3478af0c9"
+  "licensee": "public",
+  "terms_sha256": "fdaf513ae8b5d7f3ea50e27b2f14b71e16b02a28523af111e1d20e41f7f5caf2",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

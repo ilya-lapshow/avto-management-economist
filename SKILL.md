@@ -1,7 +1,7 @@
 ---
 name: avto-management-economist
 description: "Объяснить отклонения показателей бизнеса и связать их с решениями руководителей."
-license: "AutoStudio.io | AS45-EA8A2A29A012534AD32E | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-EA8A2A29A012534AD32E | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Экономист по управленческому анализу
 Объяснить отклонения показателей бизнеса и связать их с решениями руководителей.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-EA8A2A29A012534AD32E | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-EA8A2A29A012534AD32E · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
